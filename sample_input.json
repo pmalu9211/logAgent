@@ -1,0 +1,52 @@
+{
+  "window": {
+    "timestamp": "2026-04-13T10:25:00+05:30",
+    "day_of_week": "Monday",
+    "time_slot": "10:25",
+    "current_rps": 1200,
+    "baseline_rps": 1000,
+    "notes": "Post-deployment window — new auth-service v2.4.1 rolled out at 10:15."
+  },
+  "errors": [
+    {
+      "normalized_template": "Service AuthToken errored for userId=<USER_ID>, applicationId=<APP_ID>, transactionId=<TX_ID> because of invalid signature.",
+      "current_count": 87,
+      "baseline_count": 12
+    },
+    {
+      "normalized_template": "Connection timeout to <IP> after <NUM>ms for request <UUID>",
+      "current_count": 45,
+      "baseline_count": 40
+    },
+    {
+      "normalized_template": "Payment gateway returned HTTP <NUM> for transactionId=<TX_ID>",
+      "current_count": 23,
+      "baseline_count": 0
+    },
+    {
+      "normalized_template": "Rate limit exceeded for userId=<USER_ID> on endpoint /api/v2/search",
+      "current_count": 150,
+      "baseline_count": 130
+    },
+    {
+      "normalized_template": "NullPointerException at com.app.OrderService.process(OrderService.java:<NUM>)",
+      "current_count": 5,
+      "baseline_count": 2
+    },
+    {
+      "normalized_template": "Disk usage warning: /data partition at <NUM>% capacity",
+      "current_count": 3,
+      "baseline_count": 3
+    },
+    {
+      "normalized_template": "SSL certificate verification failed for upstream service inventory-svc.<IP>",
+      "current_count": 15,
+      "baseline_count": 0
+    },
+    {
+      "normalized_template": "Failed to deserialize message from Kafka topic orders-events: com.fasterxml.jackson.core.JsonParseException",
+      "current_count": 8,
+      "baseline_count": 1
+    }
+  ]
+}
